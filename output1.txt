@@ -186,3 +186,8 @@ Device code: FB68C1AC
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code E602-356C
 Device code: E602356C
+
+[2026-11-28T21:56:02] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 9DAD-58F0
+Device code: 9DAD58F0
