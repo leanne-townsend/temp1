@@ -211,3 +211,8 @@ Device code: 8643DC85
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 994F-9388
 Device code: 994F9388
+
+[2026-12-02T21:56:04] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code E0ED-2F91
+Device code: E0ED2F91
