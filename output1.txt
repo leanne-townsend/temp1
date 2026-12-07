@@ -231,3 +231,8 @@ Device code: 640330B1
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code A3BE-C044
 Device code: A3BEC044
+
+[2026-12-07T01:56:03] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 8E05-1030
+Device code: 8E051030
