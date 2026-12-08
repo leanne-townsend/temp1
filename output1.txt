@@ -245,3 +245,8 @@ Login instruction: [2026-12-07 21:56:23] error error requesting https://github.c
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4092-028C
 Device code: 4092028C
+
+[2026-12-08T09:56:03] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4730-14F3
+Device code: 473014F3
