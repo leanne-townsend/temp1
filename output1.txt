@@ -240,3 +240,8 @@ Device code: 8E051030
 [2026-12-07T21:56:23] Tunnel Summary
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: [2026-12-07 21:56:23] error error requesting https://github.com/login/device/code: error sending request for url (https://github.com/login/device/code)
+
+[2026-12-08T01:56:03] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4092-028C
+Device code: 4092028C
