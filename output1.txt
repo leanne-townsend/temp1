@@ -250,3 +250,8 @@ Device code: 4092028C
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4730-14F3
 Device code: 473014F3
+
+[2026-12-10T17:56:02] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 0142-33DF
+Device code: 014233DF
