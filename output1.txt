@@ -265,3 +265,8 @@ Device code: C0A4BF85
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code F217-51CF
 Device code: F21751CF
+
+[2026-12-16T15:48:29] Tunnel Summary
+Tunnel machine name: WIN-TARGET-2
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4E1F-74C8
+Device code: 4E1F74C8
