@@ -270,3 +270,9 @@ Device code: F21751CF
 Tunnel machine name: WIN-TARGET-2
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4E1F-74C8
 Device code: 4E1F74C8
+
+[2026-12-16T15:50:06] Tunnel Summary
+Tunnel machine name: WIN-TARGET-2
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4E1F-74C8
+Device code: 4E1F74C8
+Tunnel URL: https://vscode.dev/tunnel/win-target-2/C:/Users/defuser/Desktop/LolBass
