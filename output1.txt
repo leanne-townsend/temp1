@@ -276,3 +276,8 @@ Tunnel machine name: WIN-TARGET-2
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 4E1F-74C8
 Device code: 4E1F74C8
 Tunnel URL: https://vscode.dev/tunnel/win-target-2/C:/Users/defuser/Desktop/LolBass
+
+[2026-12-17T01:56:02] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code D191-3708
+Device code: D1913708
