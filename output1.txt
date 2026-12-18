@@ -309,3 +309,7 @@ Login instruction: [2026-12-17 21:56:22] error error requesting https://github.c
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code AFB1-B451
 Device code: AFB1B451
+
+[2026-12-18T05:56:22] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: [2026-12-18 05:56:22] error error requesting https://github.com/login/device/code: error sending request for url (https://github.com/login/device/code)
