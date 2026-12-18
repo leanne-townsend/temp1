@@ -318,3 +318,7 @@ Login instruction: [2026-12-18 05:56:22] error error requesting https://github.c
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 15DD-4187
 Device code: 15DD4187
+
+[2026-12-18T18:52:43] Tunnel Summary
+Tunnel machine name: WIN-F29P97B5CLG
+Device code: PANICKED
