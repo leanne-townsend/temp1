@@ -304,3 +304,8 @@ Device code: 4700B4B9
 [2026-12-17T21:56:22] Tunnel Summary
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: [2026-12-17 21:56:22] error error requesting https://github.com/login/device/code: error sending request for url (https://github.com/login/device/code)
+
+[2026-12-18T01:56:09] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code AFB1-B451
+Device code: AFB1B451
