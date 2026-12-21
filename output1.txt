@@ -337,3 +337,8 @@ Device code: 1693D4C8
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 28D9-E5AD
 Device code: 28D9E5AD
+
+[2026-12-21T13:56:06] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code A8D1-E4E9
+Device code: A8D1E4E9
