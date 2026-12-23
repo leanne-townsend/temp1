@@ -347,3 +347,7 @@ Device code: A8D1E4E9
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 61A9-440D
 Device code: 61A9440D
+
+[2026-12-23T11:56:28] Tunnel Summary
+Tunnel machine name: WIN-F29P97B5CLG
+Device code: PANICKED
