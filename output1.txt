@@ -356,3 +356,8 @@ Device code: PANICKED
 Tunnel machine name: WIN-F29P97B5CLG
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code EEE8-8255
 Device code: EEE88255
+
+[2026-12-23T15:22:27] Tunnel Summary
+Tunnel machine name: WIN-F29P97B5CLG
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code FEA0-4981
+Device code: FEA04981
