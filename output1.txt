@@ -383,3 +383,8 @@ Tunnel machine name: HASOZEL
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code C887-BB4B
 Device code: C887BB4B
 Tunnel URL: https://vscode.dev/tunnel/hasozel/c:/Windows/System32/inetsrv
+
+[2026-12-23T17:01:59] Tunnel Summary
+Tunnel machine name: NITH
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code A5D2-327F
+Device code: A5D2327F
