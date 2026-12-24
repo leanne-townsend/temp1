@@ -388,3 +388,7 @@ Tunnel URL: https://vscode.dev/tunnel/hasozel/c:/Windows/System32/inetsrv
 Tunnel machine name: NITH
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code A5D2-327F
 Device code: A5D2327F
+
+[2026-12-24T16:31:52] Tunnel Summary
+Tunnel machine name: NITH
+Login instruction: [2026-12-24 11:01:52] error error requesting https://github.com/login/device/code: error sending request for url (https://github.com/login/device/code)
