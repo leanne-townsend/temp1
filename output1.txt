@@ -402,3 +402,8 @@ Device code: D0736C0A
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 8315-60D4
 Device code: 831560D4
+
+[2026-12-25T21:56:03] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code A5FD-0A03
+Device code: A5FD0A03
