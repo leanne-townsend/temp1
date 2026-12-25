@@ -397,3 +397,8 @@ Login instruction: [2026-12-24 11:01:52] error error requesting https://github.c
 Tunnel machine name: NITH
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code D073-6C0A
 Device code: D0736C0A
+
+[2026-12-25T13:56:03] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 8315-60D4
+Device code: 831560D4
