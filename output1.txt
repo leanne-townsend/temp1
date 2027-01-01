@@ -431,3 +431,8 @@ Device code: 3631920D
 [2027-01-01T13:56:22] Tunnel Summary
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: [2027-01-01 13:56:22] error error requesting https://github.com/login/device/code: error sending request for url (https://github.com/login/device/code)
+
+[2027-01-01T17:56:05] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: To grant access to the server, please log into https://github.com/login/device and use code D285-23B8
+Device code: D28523B8
