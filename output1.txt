@@ -427,3 +427,7 @@ Device code: 3B970AC4
 Tunnel machine name: DESKTOP-CE25P1M
 Login instruction: To grant access to the server, please log into https://github.com/login/device and use code 3631-920D
 Device code: 3631920D
+
+[2027-01-01T13:56:22] Tunnel Summary
+Tunnel machine name: DESKTOP-CE25P1M
+Login instruction: [2027-01-01 13:56:22] error error requesting https://github.com/login/device/code: error sending request for url (https://github.com/login/device/code)
